@@ -2,7 +2,7 @@ name: Daily Egypt Gold Logger & Telegram Alert
 
 on:
   schedule:
-    - cron: '0 14 * * *'
+    - cron: '40 16 * * *'
   workflow_dispatch:
 
 permissions:
